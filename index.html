@@ -1,0 +1,101 @@
+!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercícios de Manipulação do DOM (Separado)</title>
+    <!-- 1. Link para o arquivo CSS de estilos -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body id="pageBody">
+
+    <div class="container">
+        <h1>Prática de DOM em JavaScript</h1>
+
+        <div class="grid-container">
+
+            <!-- EXERCÍCIO 1: Cor da caixa conforme o texto -->
+            <div class="exercise-box">
+                <h2>1. Cor da Caixa Conforme o Texto</h2>
+                <p>Muda a cor de fundo da caixa de resultado conforme o texto ("verde", "vermelho" ou "azul").</p>
+                <div id="ex1Box" class="result-box" style="color: white;">
+                    verde
+                </div>
+                <button onclick="changeEx1Text()" class="action-button">
+                    Mudar Cor
+                </button>
+            </div>
+
+            <!-- EXERCÍCIO 2: Mostrar ou esconder mensagem -->
+            <div class="exercise-box">
+                <h2>2. Mostrar ou Esconder Mensagem</h2>
+                <p>A mensagem abaixo só aparece se a variável `showMessage` for `true`.</p>
+                <div id="ex2Message" class="result-box" style="background-color: #ffeb3b; color: #333; display: none;">
+                    🚀 Mensagem Secreta Revelada!
+                </div>
+                <button onclick="toggleEx2Message()" class="action-button">
+                    Alternar Mensagem
+                </button>
+            </div>
+
+            <!-- EXERCÍCIO 3: Verificar idade e alterar texto -->
+            <div class="exercise-box">
+                <h2>3. Verificar Idade</h2>
+                <p>Digite sua idade para verificação (maioridade legal: 18 anos).</p>
+                <input type="number" id="ex3AgeInput" value="16" class="input-field">
+                <p id="ex3ResultText" class="result-box" style="background-color: #eee;"></p>
+                <button onclick="checkEx3Age()" class="action-button">
+                    Verificar
+                </button>
+            </div>
+
+            <!-- EXERCÍCIO 4: Mudar tema da página -->
+            <div class="exercise-box">
+                <h2>4. Mudar Tema da Página</h2>
+                <p>Altera as classes e estilos de fundo e texto da página inteira (body).</p>
+                <p id="ex4CurrentTheme" class="result-box" style="background-color: #eee; color: #333;">Tema Atual: Claro</p>
+                <button onclick="toggleEx4Theme()" class="action-button">
+                    Alternar Tema (Claro/Escuro)
+                </button>
+            </div>
+
+            <!-- EXERCÍCIO 5: Nota do aluno -->
+            <div class="exercise-box">
+                <h2>5. Nota do Aluno</h2>
+                <p>Baseado na nota (leitura direta do DOM), exibe o status de aprovação.</p>
+                <p style="font-size: 1.5em; text-align: center; font-weight: bold;">Nota: <span id="ex5GradeValue" style="color: #007bff;">6.5</span></p>
+                <p id="ex5ResultStatus" class="result-box" style="background-color: #eee;"></p>
+                <button onclick="checkEx5Grade()" class="action-button">
+                    Verificar Nota
+                </button>
+            </div>
+
+            <!-- EXERCÍCIO 6: Produto em promoção -->
+            <div class="exercise-box">
+                <h2>6. Produto em Promoção</h2>
+                <p>Se o preço for menor que R$ 100.00, a cor do texto do preço fica verde.</p>
+                <p style="font-weight: bold;">Preço: <span id="ex6PriceValue" style="color: #333; transition: color 0.3s;">R$ 129.99</span></p>
+                <p id="ex6Status" class="result-box" style="background-color: #eee;"></p>
+                <button onclick="checkEx6Promotion()" class="action-button">
+                    Verificar Promoção
+                </button>
+            </div>
+
+            <!-- EXERCÍCIO 7: Avatar do usuário -->
+            <div class="exercise-box" style="text-align: center;">
+                <h2>7. Avatar do Usuário</h2>
+                <p>Muda a imagem mostrada (o atributo `src`) com base no status "online" ou "offline".</p>
+                <img id="ex7Avatar" src="https://placehold.co/80x80/00FF00/ffffff?text=Online" alt="Avatar do Usuário" class="avatar">
+                <p id="ex7StatusText" style="font-weight: bold; color: green;">Status: Online</p>
+                <button onclick="toggleEx7Status()" class="action-button">
+                    Alternar Status
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- 2. Link para o arquivo JavaScript (idealmente no final do body) -->
+    <script src="script.js"></script>
+</body>
+</html>
